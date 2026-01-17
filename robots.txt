@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://gorgetgamel-a11y.github.io/vb/sitemap.xml
